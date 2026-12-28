@@ -1,3 +1,5 @@
+<img src="./assets/spaarth.png" alt="Spaarth" width="96" height="96">
+
 # Spaarth
 
 Spaarth helps students prepare for JEE Main and Advanced. A mock-test score tells you how you did. The harder question is what to practise tomorrow.
